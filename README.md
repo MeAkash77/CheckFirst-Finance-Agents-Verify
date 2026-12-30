@@ -1,4 +1,4 @@
-# FinRCA-Bench v1
+# CheckFirst-Finance-Agents-Verify-FinRCA-Bench v1
 
 FinRCA-Bench is a deterministic, synthetic benchmark for evaluating financial reconciliation and root-cause-analysis systems. It approximates selected enterprise accounts-payable, accounting, payment, and bank-reconciliation workflows while retaining exact causal lineage for every injected failure.
 
